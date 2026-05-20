@@ -1,0 +1,31 @@
+Table 7.5 High Speed Rail Long Run Full Costs,,,,,,,
+,,,,,,,
+,,San Francisco,Fresno,Fresno,Bakersfield,Bakersfield,
+,,Los Angeles,San Francisco,Los Angeles,San Francisco,Los Angeles,TOTAL
+,,,,,,,
+,pkt/year ('000),5177696,94866,245110,55902,79765,=SUM(C6:G6)
+,Distance (km),677,291,386,462,215,
+,,,,,,,
+Cost Category,Average Cost,,,,,,
+Infrastructure: Construction and Maintenance,0.129,=$B10*C$6,=$B10*D$6,=$B10*E$6,=$B10*F$6,=$B10*G$6,=$B10*H$6
+         (track and signalling),,,,,,,
+,,,,,,,
+Carrier: Capital Cost (Trains),0.01,=$B13*C$6,=$B13*D$6,=$B13*E$6,=$B13*F$6,=$B13*G$6,=$B13*H$6
+Carrier: Operating Cost (Railroad operations),0.05,=$B14*C$6,=$B14*D$6,=$B14*E$6,=$B14*F$6,=$B14*G$6,=$B14*H$6
+,,,,,,,
+External: Accidents,0,=$B16*C$6,=$B16*D$6,=$B16*E$6,=$B16*F$6,=$B16*G$6,=$B16*H$6
+External: Congestion,0,=$B17*C$6,=$B17*D$6,=$B17*E$6,=$B17*F$6,=$B17*G$6,=$B17*H$6
+External: Noise,0.002,=$B18*C$6,=$B18*D$6,=$B18*E$6,=$B18*F$6,=$B18*G$6,=$B18*H$6
+External: Pollution,0,=$B19*C$6,=$B19*D$6,=$B19*E$6,=$B19*F$6,=$B19*G$6,=$B19*H$6
+,,,,,,,
+User: Time,0.044,=0.04*C$6,=0.06*D$6,=0.04*E$6,=0.05*F$6,=0.04*G$6,=$B21*H$6
+,,,,,,,
+Total Cost by HSR,=SUM(B10:B21),=$B23*C$6,=$B23*D$6,=$B23*E$6,=$B23*F$6,=$B23*G$6,=$B23*H$6
+,,,,,,,
+Cost per passenger kilometer traveled,,=+C23/C6,=+D23/D6,=+E23/E6,=+F23/F6,=+G23/G6,=+H23/H6
+,,,,,,,
+External Cost per HSR Trip,,=+SUM(C16:C19)/C23*C25*C7,=+SUM(D16:D19)/D23*D25*D7,=+SUM(E16:E19)/E23*E25*E7,=+SUM(F16:F19)/F23*F25*F7,=+SUM(G16:G19)/G23*G25*G7,=SUM(C27:G27)/SUM(C29:G29)*H29
+Internal Cost per HSR Trip,,=+(C10+C13+C14+C21)/C23*C25*C7,=+(D10+D13+D14+D21)/D23*D25*D7,=+(E10+E13+E14+E21)/E23*E25*E7,=+(F10+F13+F14+F21)/F23*F25*F7,=+(G10+G13+G14+G21)/G23*G25*G7,=SUM(C28:G28)/SUM(C29:G29)*H29
+Full Cost per HSR Trip,,=+C25*C7,=+D25*D7,=+E25*E7,=+F25*F7,=+G25*G7,=(C29*C6+D29*D6+E29*E6+F29*F6+G29*G6)/H6
+,,,,,,,
+note: see chapter 6 for details; full costs in thousands; demand estimates from Leavitt et al. 1993 (IURD #609) ,,,,,,,

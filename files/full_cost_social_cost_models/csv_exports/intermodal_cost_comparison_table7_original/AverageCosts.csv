@@ -1,0 +1,20 @@
+Table 7.1 Intermodal Comparison of Long Run Average Costs,,,
+,,,
+Cost Category,Air System,High Speed Rail,Highways
+,,,
+Infrastructure: Construction and Maintenance,=AIR!B11+AIR!B12+AIR!B13+AIR!B14+AIR!B16+AIR!B17,=HSR!B10,=HIGHWAY!B11
+Carrier: Capital Cost,=AIR!B19,=HSR!B13,0
+Carrier: Operating Cost,=AIR!B20,=HSR!B14,0
+External: Accidents,=AIR!B22,=HSR!B16,=HIGHWAY!B14
+External: Congestion,=AIR!B23,=HSR!B17,=HIGHWAY!B15
+External: Noise,=AIR!B24,=HSR!B18,=HIGHWAY!B16
+External: Pollution,=AIR!B25,=HSR!B19,=HIGHWAY!B17
+User: Fixed + Variable,0,0,=HIGHWAY!B19
+User: Time,=AIR!B27,=HSR!B21,=HIGHWAY!B20
+,,,
+TOTAL,=SUM(B5:B13),=SUM(C5:C13),=SUM(D5:D13)
+,,,
+"note: $/pkt, highways assume 1.5 passengers per car; all transfers are subtracted out",,,
+,,,
+,,,
+,=B4+B5+B6++B7+B12,=C4+C5+C6++C7+C12,=D4+D5+D6++D7+D12

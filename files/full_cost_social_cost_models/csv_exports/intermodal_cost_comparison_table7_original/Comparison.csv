@@ -1,0 +1,12 @@
+Table 7.6 Comparison of Total Annual Costs Between Modes,,,,,,
+,,,,,,
+,San Francisco,Fresno,Fresno,Bakersfield,Bakersfield,
+Mode,Los Angeles,San Francisco,Los Angeles,San Francisco,Los Angeles,TOTAL
+High Speed Rail,=HSR!C23,=HSR!D23,=HSR!E23,=HSR!F23,=HSR!G23,=HSR!H23
+Highway,=HIGHWAY!C22,=HIGHWAY!D22,=HIGHWAY!E22,=HIGHWAY!F22,=HIGHWAY!G22,=HIGHWAY!H22
+Air,=AIR!C29,=AIR!D29,=AIR!E29,=AIR!F29,=AIR!G29,=AIR!H29
+Highway + Air,=SUM(B6:B7),=SUM(C6:C7),=SUM(D6:D7),=SUM(E6:E7),=SUM(F6:F7),=SUM(G6:G7)
+HSR deficit:,,,,,,
+Highway + Air - High Speed Rail ,=+B8-B5,=+C8-C5,=+D8-D5,=+E8-E5,=+F8-F5,=+G8-G5
+,,,,,,
+"note: comparison of total annual cost of diverted trips, see text for discussion",,,,,,

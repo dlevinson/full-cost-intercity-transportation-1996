@@ -1,0 +1,81 @@
+Table 7.4 Air System Long Run Full Costs,,,,,,,
+,,San Francisco,Fresno,Fresno,Bakersfield,Bakersfield,
+,,Los Angeles,San Francisco,Los Angeles,San Francisco,Los Angeles,TOTAL
+,,,,,,,
+,HSR pkt/year ('000),5177696,94866,245110,55902,79765,=SUM(C5:G5)
+,percent diverted from Air,=1-0.5,=1-0.86,=1-0.72,=1-0.72,=1-0.86,=+H7/H5
+,Air Diverted pkt/year ('000),=+C5*C6,=+D5*D6,=+E5*E6,=+F5*F6,=+G5*G6,=SUM(C7:G7)
+,Air Distance (km),626,251,418,420,200,
+,,,,,,,
+Cost Category,Average Cost,,,,,,
+Infrastructure: Airways (ARTCC),=B53,=+C$7*C53,=+D$7*D53,=+E$7*E53,=+F$7*F53,=+G$7*G53,=SUM(C11:G11)
+Infrastructure: Airways (TRACON),=B54,=+C$7*C54,=+D$7*D54,=+E$7*E54,=+F$7*F54,=+G$7*G54,=SUM(C12:G12)
+Infrastructure: Airways (ACTC),=B55,=+C$7*C55,=+D$7*D55,=+E$7*E55,=+F$7*F55,=+G$7*G55,=SUM(C13:G13)
+Infrastructure: Airways (FSS),=B56,=+C$7*C56,=+D$7*D56,=+E$7*E56,=+F$7*F56,=+G$7*G56,=SUM(C14:G14)
+,,,,,,,
+Infrastructure: Airport Terminal,=B58,=+C$7*C58,=+D$7*D58,=+E$7*E58,=+F$7*F58,=+G$7*G58,=SUM(C16:G16)
+Infrastructure: Airport Airside,=B59,=+C$7*C59,=+D$7*D59,=+E$7*E59,=+F$7*F59,=+G$7*G59,=SUM(C17:G17)
+,,,,,,,
+Carrier: Capital Cost (Planes),=B61,=+C$7*C61,=+D$7*D61,=+E$7*E61,=+F$7*F61,=+G$7*G61,=SUM(C19:G19)
+Carrier: Operating Cost (airline operations),=B62,=+C$7*C62,=+D$7*D62,=+E$7*E62,=+F$7*F62,=+G$7*G62,=SUM(C20:G20)
+,,,,,,,
+External: Accidents,=B64,=+C$7*C64,=+D$7*D64,=+E$7*E64,=+F$7*F64,=+G$7*G64,=SUM(C22:G22)
+External: Congestion,=B65,=+C$7*C65,=+D$7*D65,=+E$7*E65,=+F$7*F65,=+G$7*G65,=SUM(C23:G23)
+External: Noise,=B66,=+C$7*C66,=+D$7*D66,=+E$7*E66,=+F$7*F66,=+G$7*G66,=SUM(C24:G24)
+External: Pollution,=B67,=+C$7*C67,=+D$7*D67,=+E$7*E67,=+F$7*F67,=+G$7*G67,=SUM(C25:G25)
+,,,,,,,
+User: Time,0.0114,=+C$7*C69,=+D$7*D69,=+E$7*E69,=+F$7*F69,=+G$7*G69,=SUM(C27:G27)
+,,,,,,,
+Total Cost by Air,=SUM(B11:B27),=SUM(C11:C27),=SUM(D11:D27),=SUM(E11:E27),=SUM(F11:F27),=SUM(G11:G27),=SUM(H11:H27)
+,,,,,,,
+Cost per passenger kilometer traveled,,=+C29/C7,=+D29/D7,=+E29/E7,=+F29/F7,=+G29/G7,=+H29/H7
+,,,,,,,
+External Cost per Air Trip,,=+(SUM(C22:C25)/C29)*C31*C8,=+(SUM(D22:D25)/D29)*D31*D8,=+(SUM(E22:E25)/E29)*E31*E8,=+(SUM(F22:F25)/F29)*F31*F8,=+(SUM(G22:G25)/G29)*G31*G8,=SUM(C33:G33)/SUM(C35:G35)*H35
+Internal Cost per Air Trip,,=+(C11+C19+C20+C27)/C29*C31*C8,=+(D11+D19+D20+D27)/D29*D31*D8,=+(E11+E19+E20+E27)/E29*E31*E8,=+(F11+F19+F20+F27)/F29*F31*F8,=+(G11+G19+G20+G27)/G29*G31*G8,=SUM(C34:G34)/SUM(C35:G35)*H35
+Full Cost per Air Trip,,=+C31*C8,=+D31*D8,=+E31*E8,=+F31*F8,=+G31*G8,=(C35*C7+D35*D7+E35*E7+F35*F7+G35*G7)/H7
+,,,,,,,
+note: see chapter 5 for details; full costs in thousands; pkt assumes % diverted from HSR - estimated by authors,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+WORKING TABLE: UNIT COSTS,,,,,,,
+Table 7.4 Air System Long Run Full Costs,,,,,,,
+,,San Francisco,Fresno,Fresno,Bakersfield,Bakersfield,
+,,Los Angeles,San Francisco,Los Angeles,San Francisco,Los Angeles,
+,,,,,,,
+,HSR pkt/year ('000),5177696,94866,245110,55902,79765,
+,percent diverted from Air,=1-0.5,=1-0.86,=1-0.72,=1-0.72,=1-0.86,
+,Air Diverted pkt/year ('000),=+C47*C48,=+D47*D48,=+E47*E48,=+F47*F48,=+G47*G48,
+,Air Distance (km),626,251,418,420,200,
+,,,,,,,
+Cost Category,Average Cost,,,,,,
+Infrastructure: Airways (ARTCC),=(C53*$C$49+D53*$D$49+E53*$E$49+F$49*$F53+G$49*$G53)/SUM(C$49:G$49),0.0033,0.0083,0.005,0.005,0.0083,
+Infrastructure: Airways (TRACON),=(C54*$C$49+D54*$D$49+E54*$E$49+F$49*$F54+G$49*$G54)/SUM(C$49:G$49),0.0015,0.0038,0.0023,0.0023,0.0038,
+Infrastructure: Airways (ACTC),=(C55*$C$49+D55*$D$49+E55*$E$49+F$49*$F55+G$49*$G55)/SUM(C$49:G$49),0.0009,0.0024,0.0014,0.0014,0.0024,
+Infrastructure: Airways (FSS),=(C56*$C$49+D56*$D$49+E56*$E$49+F$49*$F56+G$49*$G56)/SUM(C$49:G$49),0.0008,0.002,0.0012,0.0012,0.002,
+,,,,,,,
+Infrastructure: Airport Terminal,=(C58*$C$49+D58*$D$49+E58*$E$49+F$49*$F58+G$49*$G58)/SUM(C$49:G$49),0.0091,0.0228,0.0137,0.0137,0.0228,
+Infrastructure: Airport Airside,=(C59*$C$49+D59*$D$49+E59*$E$49+F$49*$F59+G$49*$G59)/SUM(C$49:G$49),0.0021,0.0052,0.0031,0.0031,0.0052,
+,,,,,,,
+Carrier: Capital Cost (Planes),0.0606,0.0606,0.0606,0.0606,0.0606,0.0606,
+Carrier: Operating Cost (airline operations),0.034,0.034,0.034,0.034,0.034,0.034,
+,,,,,,,
+External: Accidents,0.00042,0.00042,0.00042,0.00042,0.00042,0.00042,
+External: Congestion,0.0017,0.0017,0.0017,0.0017,0.0017,0.0017,
+External: Noise,0.0043,0.0043,0.0043,0.0043,0.0043,0.0043,
+External: Pollution,0.0009,0.0009,0.0009,0.0009,0.0009,0.0009,
+,,,,,,,
+User: Time,0.0114,0.0114,0.0114,0.0114,0.0114,0.0114,
+,,,,,,,
+Total Cost by Air,=SUM(B53:B69),=SUM(C53:C69),=SUM(D53:D69),=SUM(E53:E69),=SUM(F53:F69),=SUM(G53:G69),
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,

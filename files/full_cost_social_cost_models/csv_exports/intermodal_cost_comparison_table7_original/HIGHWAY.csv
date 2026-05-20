@@ -1,0 +1,32 @@
+Table 7.3 Highway Long Run Full Costs,,,,,,,
+,,San Francisco,Fresno,Fresno,Bakersfield,Bakersfield,
+,,Los Angeles,San Francisco,Los Angeles,San Francisco,Los Angeles,TOTAL
+,,,,,,,
+,HSR pkt/year ('000),5177696,94866,245110,55902,79765,=SUM(C5:G5)
+,percent diverted from Highway,0.5,0.86,0.72,0.72,0.86,=+H7/H5
+,Highway Diverted pkt/year ('000),=+C5*C6,=+D5*D6,=+E5*E6,=+F5*F6,=+G5*G6,=SUM(C7:G7)
+,Distance (km),677,291,386,462,215,
+,,,,,,,
+Cost Category,Average Cost,,,,,,
+Infrastructure: Construction and Maintenance,0.012,=+C$7*$B11,=+D$7*$B11,=+E$7*$B11,=+F$7*$B11,=+G$7*$B11,=+H$7*$B11
+         (roadbed),,,,,,,
+,,,,,,,
+External: Accidents,0.02,=+C$7*$B14,=+D$7*$B14,=+E$7*$B14,=+F$7*$B14,=+G$7*$B14,=+H$7*$B14
+External: Congestion,0.0046,=+C$7*$B15,=+D$7*$B15,=+E$7*$B15,=+F$7*$B15,=+G$7*$B15,=+H$7*$B15
+External: Noise,0.0045,=+C$7*$B16,=+D$7*$B16,=+E$7*$B16,=+F$7*$B16,=+G$7*$B16,=+H$7*$B16
+External: Pollution,0.0031,=+C$7*$B17,=+D$7*$B17,=+E$7*$B17,=+F$7*$B17,=+G$7*$B17,=+H$7*$B17
+,,,,,,,
+User: Fixed + Variable (Cars),0.086,=+C$7*$B19,=+D$7*$B19,=+E$7*$B19,=+F$7*$B19,=+G$7*$B19,=+H$7*$B19
+User: Time,0.1,=+C$7*$B20,=+D$7*$B20,=+E$7*$B20,=+F$7*$B20,=+G$7*$B20,=+H$7*$B20
+,,,,,,,
+Total Cost by Highway,=SUM(B11:B20),=SUM(C11:C20),=SUM(D11:D20),=SUM(E11:E20),=SUM(F11:F20),=SUM(G11:G20),=SUM(H11:H20)
+,,,,,,,
+Cost per passenger kilometer traveled,,=+C22/C7,=+D22/D7,=+E22/E7,=+F22/F7,=+G22/G7,=+H22/H7
+,,,,,,,
+External Cost per Highway Trip,,=+SUM(C14:C17)/C22*C24*C8,=+SUM(D14:D17)/D22*D24*D8,=+SUM(E14:E17)/E22*E24*E8,=+SUM(F14:F17)/F22*F24*F8,=+SUM(G14:G17)/G22*G24*G8,=SUM(C26:G26)/SUM(C28:G28)*H28
+Internal Cost per Highway Trip,,=(C11+C19+C20)/C22*C24*C8,=(D11+D19+D20)/D22*D24*D8,=(E11+E19+E20)/E22*E24*E8,=(F11+F19+F20)/F22*F24*F8,=(G11+G19+G20)/G22*G24*G8,=SUM(C27:G27)/SUM(C28:G28)*H28
+Full Cost per Highway Trip,,=+C24*C8,=+D24*D8,=+E24*E8,=+F24*F8,=+G24*G8,=(C28*C7+D28*D7+E28*E7+F28*F7+G28*G7)/H7
+,,,,,,,
+note: see chapter 4 for details; full costs in thousands; pkt assumes % diverted from HSR estimated by authors,,,,,,,
+,,,,,,,
+,,,,,,,
